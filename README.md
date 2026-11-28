@@ -1,5 +1,8 @@
 # sparks-effect-website
 
+> [!IMPORTANT]
+> **This repository has moved.** As of Nov 28, 2026, this code lives in the [`website/`](https://github.com/andrewcgraves/sparks-effect/tree/main/website) directory of the [sparks-effect](https://github.com/andrewcgraves/sparks-effect) monorepo, with its history. Open issues, branches and pull requests there. This repository no longer builds or releases, and it will be archived.
+
 Vue (Vite) frontend for the Sparks Effect isochrone map — visualizing "travel zones" reachable by
 walking, biking, transit, and driving with a new rail line as part of the trip, talking to a Go API proxy.
 
